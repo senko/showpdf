@@ -4,6 +4,8 @@ version = "0.1.0"
 edition = "2024"
 rust-version = "1.92"
 description = "A keyboard-only, single-page PDF viewer for GTK 4"
+license = "GPL-2.0-only OR GPL-3.0-only"
+publish = false
 
 [dependencies]
 gtk = { package = "gtk4", version = "0.11" }

@@ -44,3 +44,8 @@ sends keyboard, pointer and resize events, and compares the rendered pixels
 to the expected pages and margins. No desktop session is needed.
 
 To test a release build, run `python3 tests/e2e.py target/release/showpdf`.
+
+## License
+
+showpdf is licensed under the [GNU General Public License](LICENSE), version 2
+or version 3, at your choice.
